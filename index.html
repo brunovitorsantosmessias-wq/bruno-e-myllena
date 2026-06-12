@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Você Myllena 💜</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#6a11cb,#8e44ad,#c471ed);
+height:100vh;
+overflow:hidden;
+color:white;
+}
+
+.pagina{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:30px;
+text-align:center;
+}
+
+.ativa{
+display:flex;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:25px;
+max-width:850px;
+box-shadow:0 0 25px rgba(0,0,0,.25);
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+button{
+margin-top:20px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#7b2cbf;
+font-weight:bold;
+font-size:1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+font-size:30px;
+opacity:.4;
+animation:subir linear infinite;
+}
+
+@keyframes subir{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-120px);
+}
+}
+
+img{
+max-width:400px;
+width:100%;
+border-radius:20px;
+margin-bottom:20px;
+box-shadow:0 0 20px rgba(255,255,255,.4);
+}
+
+.texto{
+font-size:1.1rem;
+line-height:1.8;
+max-height:400px;
+overflow-y:auto;
+padding-right:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- Página 1 -->
+<div class="pagina ativa" id="p1">
+<div class="card">
+<h1>Para você Myllena 💜💜</h1>
+<p>Preparei uma surpresa especial para você...</p>
+
+<button onclick="mostrar('p2')">
+💌 Entrar na Carta de Amor
+</button>
+</div>
+</div>
+
+<!-- Página 2 -->
+<div class="pagina" id="p2">
+<div class="card">
+<h2>💜 Feliz Dia dos Namorados 💜</h2>
+
+<div class="texto">
+<p>
+Meu amor, cada momento ao seu lado é especial.
+Você ilumina meus dias, faz meu coração sorrir
+e transforma os momentos simples em lembranças
+inesquecíveis.
+</p>
+
+<br>
+
+<p>
+Obrigado por ser essa pessoa incrível que me faz
+sentir amado, compreendido e feliz.
+</p>
+
+<br>
+
+<p>
+Você é o meu lugar favorito no mundo. 💜
+</p>
+
+<br>
+
+<p>
+Feliz Dia dos Namorados, minha princesa! 💜🫶🏻
+</p>
+</div>
+
+<button onclick="mostrar('p3')">
+➡️ Próxima Página
+</button>
+</div>
+</div>
+
+<!-- Página 3 -->
+<div class="pagina" id="p3">
+<div class="card">
+
+<!-- TROQUE foto.jpg PELA SUA FOTO -->
+<img src="c:\Users\Bruno Vitor\Pictures\WhatsApp Image 2026-06-11 at 22.03.13.jpeg" alt="Nós dois">
+
+<div class="texto">
+
+<p><strong>Oii, minha princesa 💜🫶🏻</strong></p>
+
+<br>
+
+<p>
+Vim por meio deste texto te desejar um Feliz Dia dos Namorados e agradecer por sempre estar comigo e me ajudar em tudo o que preciso. Às vezes sou meio difícil, mas prometo mudar e melhorar a cada dia.
+</p>
+
+<br>
+
+<p>
+Eu amo muito você e sempre vou levar você comigo através da camiseta, da corrente, da pulseira e, principalmente, do amor que você demonstra por mim. Você é muito incrível, amor. Sua presença comigo é como estar em um paraíso. Você sempre será minha princesinha... 💜
+</p>
+
+<br>
+
+<p>
+Meu amor por você é algo que nem a NASA conseguiria calcular. É algo profundo, algo que só me faz bem e que, a cada dia que passa, me faz sentir uma pessoa incrível. Mesmo quando eu não gosto muito de mim mesmo, suas palavras e o som da sua voz me fazem sentir a sensação de ser amado de verdade.
+</p>
+
+<br>
+
+<p>
+Meu amor por você é verdadeiro e fiel. Nunca vou falhar com você. Você sempre será a única na minha vida e minha futura mulher. 💜🫶🏻🫶🏻
+</p>
+
+<br>
+
+<p>
+Eu amo você do fundo da minha alma, minha linda. Não se esqueça: eu, Bruno Vitor, sempre estarei aqui para te apoiar nas vitórias e nas derrotas. Sou seu fã número 1 e sempre vou ser. 💘💘
+</p>
+
+<br>
+
+<h2>💜 Feliz Dia dos Namorados, meu amor! 💜</h2>
+
+</div>
+
+</div>
+</div>
+
+<script>
+function mostrar(id){
+document.querySelectorAll('.pagina').forEach(p=>{
+p.classList.remove('ativa');
+});
+document.getElementById(id).classList.add('ativa');
+}
+
+const hearts=document.getElementById('hearts');
+
+for(let i=0;i<60;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='💜';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(20+Math.random()*30)+'px';
+h.style.animationDuration=(5+Math.random()*10)+'s';
+hearts.appendChild(h);
+}
+</script>
+
+</body>
+</html>
